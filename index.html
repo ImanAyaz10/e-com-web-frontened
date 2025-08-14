@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>BAGSBYIMO</title>
+  
+</head>
+<body>
+  <header>
+    <h1>BAGSBYIMO<h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Stylish Bags for Every Occasion </h2>
+      <p>Discover our new collection of premium quality bags made for your everyday fashion and travel needs.</p>
+      <button onclick="scrollToProducts()">Shop Now</button>
+    </div>
+    <div class="hero-img">
+      <img src="3be574b8ce66153e9de629327ad2cf13.jpg" alt="3D Bag">
+    </div>
+  </section>
+
+  <div id="cart-message">Item added to cart!</div>
+
+  <section class="products" id="product-section">
+    <div class="card">
+      <img src="a704602347d4220ee7e57e9836b82258 (1).jpg"Bag 1">
+      <h3>Leather Bag</h3>
+      <p>Elegant and durable, perfect for travel.</p>
+      <button onclick="addToCart('Leather Backpack')">Add to Cart</button>
+    </div>
+    <div class="card">
+      <img src="e0a33b77129b759e3f3fbd29890e9194.jpg" alt="Bag 2">
+      <h3>Casual </h3>
+      <p>Lightweight and stylish for daily use.</p>
+      <button onclick="addToCart('Casual Tote')">Add to Cart</button>
+    </div>
+    <div class="card">
+      <img src="iiiiii.webp" alt="Bag 3">
+      <h3>Designer bag</h3>
+      <p>Premium design for special events.</p>
+      <button onclick="addToCart('Designer Handbag')">Add to Cart</button>
+    </div>
+    <div class="card">
+  <img src="cnv b.jpg" alt="Canvas Travel Bag">
+  <h3>Canvas Travel Bag</h3>
+  <p>Sturdy and spacious for longer trips.</p>
+  <button onclick="addToCart('Canvas Travel Bag')">Add to Cart</button>
+</div>
+
+<div class="card">
+  <img src="sb.jpg" alt="Mini Shoulder Bag">
+  <h3>Mini Shoulder Bag</h3>
+  <p>Compact and trendy for essentials.</p>
+  <button onclick="addToCart('Mini Shoulder Bag')">Add to Cart</button>
+</div>
+
+<div class="card">
+  <img src="lptp b.jpg" alt="Office Laptop Bag">
+  <h3>Office Laptop Bag</h3>
+  <p>Professional design for daily office use.</p>
+  <button onclick="addToCart('Office Laptop Bag')">Add to Cart</button>
+</div>
+  </section>
+
+  <footer>
+    &copy; 2025 BAGSBYIMO. All rights reserved.
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
